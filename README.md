@@ -7,6 +7,13 @@ kvz now installs from
 brew install breezyindustries/quark/kvz
 ```
 
-If you installed kvz from this tap, `brew update` moves it to the new one, because of
-[`tap_migrations.json`](tap_migrations.json). Keep this repository: without it, those installs stop
-getting updates.
+If you installed kvz from this tap, move it to the new one to keep getting updates:
+
+```sh
+brew tap breezyindustries/quark
+brew trust breezyindustries/quark/kvz
+brew reinstall kvz
+```
+
+`brew update` prints these commands too, because of
+[`tap_migrations.json`](tap_migrations.json), so keep this repository.
