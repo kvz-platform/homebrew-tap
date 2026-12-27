@@ -1,19 +1,12 @@
-# kvz Homebrew tap
+# kvz's old Homebrew tap
 
-Homebrew formulae for [kvz](https://github.com/kvz-platform/kvz), native macOS
-Kubernetes.
+kvz now installs from
+[breezyindustries/homebrew-quark](https://github.com/breezyindustries/homebrew-quark):
 
 ```sh
-brew install kvz-platform/tap/kvz
+brew install breezyindustries/quark/kvz
 ```
 
-kvz needs an Apple Silicon Mac running macOS 26 or later. The formula installs
-a signed `kvz` binary and the pod kernel.
-
-Upgrade with `brew upgrade kvz`.
-
-## How this tap is updated
-
-`Formula/kvz.rb` is written by the kvz release pipeline from
-[`packaging/homebrew/kvz.rb.tmpl`](https://github.com/kvz-platform/kvz/blob/main/packaging/homebrew/kvz.rb.tmpl).
-Please send changes there, not here.
+If you installed kvz from this tap, `brew update` moves it to the new one, because of
+[`tap_migrations.json`](tap_migrations.json). Keep this repository: without it, those installs stop
+getting updates.
